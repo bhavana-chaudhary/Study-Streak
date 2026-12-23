@@ -1,0 +1,61 @@
+{
+  "best_model": "HistGradientBoostingRegressor",
+  "split": {
+    "method": "GroupShuffleSplit",
+    "group_col": "user_id",
+    "test_size": 0.2,
+    "random_seed": 42,
+    "train_rows": 400261,
+    "test_rows": 99739,
+    "train_users": 60342,
+    "test_users": 15086,
+    "overlapping_users": 0,
+    "train_perfect_recall_pct": 83.76,
+    "test_perfect_recall_pct": 83.78
+  },
+  "models": [
+    {
+      "Model": "HistGradientBoostingRegressor",
+      "MAE": 0.17138247184976443,
+      "RMSE": 0.2703360448639788,
+      "R2": 0.028045501990927812,
+      "Binary_ROC_AUC": 0.6072237731104562,
+      "Binary_Accuracy": 0.8383881931842108,
+      "Binary_Brier": 0.1360607522040457
+    },
+    {
+      "Model": "Linear Regression (Baseline)",
+      "MAE": 0.17201693795736953,
+      "RMSE": 0.2709436281666481,
+      "R2": 0.023671635009003045,
+      "Binary_ROC_AUC": 0.6012092648049897,
+      "Binary_Accuracy": 0.8379871464522404,
+      "Binary_Brier": 0.13636517350041671
+    },
+    {
+      "Model": "Half-Life Regression (HLR)",
+      "MAE": 0.17258928688108902,
+      "RMSE": 0.271483580782447,
+      "R2": 0.019776386782795363,
+      "Binary_ROC_AUC": 0.5944111075426958,
+      "Binary_Accuracy": 0.8378367539277515,
+      "Binary_Brier": 0.13675696576149332
+    }
+  ],
+  "reference_mean_predictor": {
+    "MAE": 0.1761351771378325,
+    "RMSE": 0.27421097715469067,
+    "R2": -1.771977933584523e-05,
+    "Binary_ROC_AUC": 0.5,
+    "Binary_Accuracy": 0.8378367539277515,
+    "Binary_Brier": 0.13920237054478163
+  },
+  "reference_binary_logistic_regression": {
+    "MAE": 0.21026506093026015,
+    "RMSE": 0.27723707604040826,
+    "R2": -0.02221121715815677,
+    "Binary_ROC_AUC": 0.6015594304566334,
+    "Binary_Accuracy": 0.8382578529963204,
+    "Binary_Brier": 0.1327598049722712
+  }
+}
