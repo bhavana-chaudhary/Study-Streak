@@ -1,5 +1,7 @@
 # Adaptive Forgetting-Curve & College Study-Streak App (Phase 1 + Phase 2)
 
+🔗 **Live Interactive App:** [Try StudyStreak here](https://studystreak-app.streamlit.app/?user=demo)
+
 An end-to-end Data Science & ML Product project that moves from **offline forgetting-curve modeling on 12.85M Duolingo learning traces (Phase 1)** to a **working Streamlit + SQLite + Lightweight TF-IDF RAG Study-Streak Web App (Phase 2)**.
 
 ---
@@ -101,8 +103,6 @@ Evaluated on **99,739 test traces across 15,086 unseen learners** (`GroupShuffle
 forgetting curve project/
 ├── app.py                             # Phase 2: 4-tab Streamlit Study-Streak & RAG App
 ├── phase1_forgetting_model.ipynb      # Phase 1: Executed Jupyter Notebook walkthrough
-├── LEARNING_GUIDE.md                  # Phase 1 plain-English guide + 5 interview Q&As
-├── PHASE2_LEARNING_GUIDE.md           # Phase 2 plain-English guide + 5 interview Q&As
 ├── requirements.txt                   # Lightweight Python 3.14-compatible dependencies
 ├── .env.example                       # Template for GEMINI_API_KEY
 ├── .gitignore                         # Ignores 1.3 GB CSV, .env, .venv/, local DB
@@ -132,7 +132,3 @@ forgetting curve project/
 
 ---
 
-## Plain-English Learning Guides
-
-- **Phase 1 Guide:** [LEARNING_GUIDE.md](LEARNING_GUIDE.md) (dataset columns, `GroupShuffleSplit`, engineered features, MAE/RMSE, 5 interview Q&As)
-- **Phase 2 Guide:** [PHASE2_LEARNING_GUIDE.md](PHASE2_LEARNING_GUIDE.md) (SQLite schema, TF-IDF RAG explained simply, `forgetting_model.pkl` integration, 5 interview Q&As)
