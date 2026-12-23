@@ -4,17 +4,17 @@
 
 ## The Problem
 
-Students preparing for exams face three compounding issues:
-- **Invisible memory decay:** You study a topic, feel confident, and move on—without realizing you will forget most of it within days if you don't review it at the right time.
-- **No prioritization:** When exams are weeks away, it is hard to know *which* specific topic is most at risk of being forgotten today versus which ones are still fresh.
-- **Passive revision:** Re-reading lecture PDFs and notes creates an illusion of mastery, but manually creating practice questions from your own syllabus is too slow.
+Effective exam preparation is fundamentally a **resource-allocation problem under uncertainty**:
+- **Unobserved memory decay:** Recall probability drops non-linearly based on elapsed time, prior accuracy, and practice history, yet learners have no quantitative way to estimate their current retention state across a large syllabus.
+- **Suboptimal revision scheduling:** Static timetables and rigid heuristic spaced-repetition rules ignore individual performance trends and hard exam deadlines, leading learners to over-review mastered topics while high-risk topics silently decay.
+- **High-friction active recall:** Measuring true retention requires testing against specific course material, but manually turning dense lecture notes and PDFs into targeted practice questions is too slow to sustain.
 
 ## The Solution
 
-**StudyStreak** turns raw study notes into a prioritized, active-recall revision schedule:
-1. **Predicts forgetting risk:** Estimates the probability that you will recall each topic today based on how long ago you studied it and your past quiz performance.
-2. **Automates active recall:** Generates targeted 5-question quizzes directly from your uploaded PDFs or notes so you test actual retention instead of passively re-reading.
-3. **Tracks exam readiness:** Combines topic-level recall risk, study streaks, and exam-date countdowns into one dashboard so you always know what to revise next.
+**StudyStreak** turns unstructured study material into a quantitative, deadline-aware revision system:
+1. **Data-driven forgetting risk:** Estimates topic-level recall probability from elapsed time and past quiz performance, ranking the syllabus by live risk instead of guesswork.
+2. **Deadline-aware prioritization:** Combines predicted retention risk with exam-date countdowns and study streaks to surface the highest-impact topics to review each day.
+3. **Source-grounded active recall:** Automatically generates targeted quizzes directly from uploaded notes and PDFs, feeding each quiz result back into the system to update retention estimates.
 
 An end-to-end Data Science & ML Product project that moves from **offline forgetting-curve modeling on 12.85M Duolingo learning traces (Phase 1)** to a **working Streamlit + SQLite + Lightweight TF-IDF RAG Study-Streak Web App (Phase 2)**.
 
