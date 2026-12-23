@@ -2,6 +2,20 @@
 
 🔗 **Live Interactive App:** [Try StudyStreak here](https://studystreak-app.streamlit.app/?user=demo)
 
+## The Problem
+
+Students preparing for exams face three compounding issues:
+- **Invisible memory decay:** You study a topic, feel confident, and move on—without realizing you will forget most of it within days if you don't review it at the right time.
+- **No prioritization:** When exams are weeks away, it is hard to know *which* specific topic is most at risk of being forgotten today versus which ones are still fresh.
+- **Passive revision:** Re-reading lecture PDFs and notes creates an illusion of mastery, but manually creating practice questions from your own syllabus is too slow.
+
+## The Solution
+
+**StudyStreak** turns raw study notes into a prioritized, active-recall revision schedule:
+1. **Predicts forgetting risk:** Estimates the probability that you will recall each topic today based on how long ago you studied it and your past quiz performance.
+2. **Automates active recall:** Generates targeted 5-question quizzes directly from your uploaded PDFs or notes so you test actual retention instead of passively re-reading.
+3. **Tracks exam readiness:** Combines topic-level recall risk, study streaks, and exam-date countdowns into one dashboard so you always know what to revise next.
+
 An end-to-end Data Science & ML Product project that moves from **offline forgetting-curve modeling on 12.85M Duolingo learning traces (Phase 1)** to a **working Streamlit + SQLite + Lightweight TF-IDF RAG Study-Streak Web App (Phase 2)**.
 
 ---
